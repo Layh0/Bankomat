@@ -1,0 +1,49 @@
+﻿<Window x:Class="practika.PhoneInputWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Ввод номера телефона" Height="700" Width="400"
+        WindowStartupLocation="CenterScreen" ResizeMode="NoResize">
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Отображение номера -->
+        <TextBlock x:Name="txtPhoneDisplay" Text="+7 " 
+                   FontSize="32" FontWeight="Bold" HorizontalAlignment="Center" 
+                   Margin="0,20,0,30"/>
+
+        <!-- Цифровая клавиатура -->
+        <UniformGrid Grid.Row="1" Rows="4" Columns="3" HorizontalAlignment="Center" VerticalAlignment="Center">
+            <!-- Ряд 1 -->
+            <Button Content="1" Tag="1" Width="80" Height="60" Margin="5" Click="DigitButton_Click"/>
+            <Button Content="2" Tag="2" Width="80" Height="60" Margin="5" Click="DigitButton_Click"/>
+            <Button Content="3" Tag="3" Width="80" Height="60" Margin="5" Click="DigitButton_Click"/>
+            <!-- Ряд 2 -->
+            <Button Content="4" Tag="4" Width="80" Height="60" Margin="5" Click="DigitButton_Click"/>
+            <Button Content="5" Tag="5" Width="80" Height="60" Margin="5" Click="DigitButton_Click"/>
+            <Button Content="6" Tag="6" Width="80" Height="60" Margin="5" Click="DigitButton_Click"/>
+            <!-- Ряд 3 -->
+            <Button Content="7" Tag="7" Width="80" Height="60" Margin="5" Click="DigitButton_Click"/>
+            <Button Content="8" Tag="8" Width="80" Height="60" Margin="5" Click="DigitButton_Click"/>
+            <Button Content="9" Tag="9" Width="80" Height="60" Margin="5" Click="DigitButton_Click"/>
+            <!-- Ряд 4 -->
+            <Button Content="*" Width="80" Height="60" Margin="5" Click="DigitButton_Click"/>
+            <Button Content="0" Tag="0" Width="80" Height="60" Margin="5" Click="DigitButton_Click"/>
+            <Button Content="#" Width="80" Height="60" Margin="5" Click="DigitButton_Click"/>
+        </UniformGrid>
+
+        <!-- Кнопки управления -->
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,30,0,0">
+            <Button x:Name="btnBack" Content="Назад" Width="100" Height="50" Margin="5" 
+                    Background="#808080" Foreground="White" Click="BtnBack_Click"/>
+            <Button Content="Удалить" Width="100" Height="50" Margin="5" 
+                    Background="#FF6B6B" Foreground="White" Click="BtnDelete_Click"/>
+            <Button x:Name="btnNext" Content="Далее" Width="100" Height="50" Margin="5" 
+                    Background="#4CAF50" Foreground="Black" Click="BtnNext_Click" IsEnabled="False"/>
+        </StackPanel>
+    </Grid>
+</Window>

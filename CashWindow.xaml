@@ -1,0 +1,34 @@
+﻿<Window x:Class="practika.CashWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Пополнение баланса" Height="620" Width="520"
+        WindowStartupLocation="CenterScreen" ResizeMode="NoResize">
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Margin="0,0,0,20">
+            <TextBlock x:Name="txtPhone" Text="Номер: " FontSize="20" FontWeight="Bold" Margin="0,0,0,8"/>
+            <TextBlock x:Name="txtOperator" Text="Оператор: " FontSize="16" Margin="0,0,0,8"/>
+            <TextBlock x:Name="txtPhoneBal" Text="Баланс телефона: 0.00 руб." FontSize="16" Foreground="Blue" Margin="0,0,0,8"/>
+            <TextBlock x:Name="txtAmount" Text="Сумма к оплате: 0.00 руб." FontSize="18" Foreground="Green" FontWeight="Bold"/>
+        </StackPanel>
+
+        <WrapPanel Grid.Row="1" HorizontalAlignment="Center" VerticalAlignment="Center">
+            <Button Content="50 ₽" Width="110" Height="60" Margin="8" Background="#90EE90" Click="AmountButton_Click"/>
+            <Button Content="100 ₽" Width="110" Height="60" Margin="8" Background="#90EE90" Click="AmountButton_Click"/>
+            <Button Content="200 ₽" Width="110" Height="60" Margin="8" Background="#90EE90" Click="AmountButton_Click"/>
+            <Button Content="500 ₽" Width="110" Height="60" Margin="8" Background="#90EE90" Click="AmountButton_Click"/>
+            <Button Content="1000 ₽" Width="110" Height="60" Margin="8" Background="#90EE90" Click="AmountButton_Click"/>
+            <Button Content="5000 ₽" Width="110" Height="60" Margin="8" Background="#90EE90" Click="AmountButton_Click"/>
+        </WrapPanel>
+
+        <Button Grid.Row="2" Content=" Оплатить" Width="220" Height="60" 
+                Margin="0,20,0,0" FontSize="20" FontWeight="Bold" 
+                Background="#4682B4" Foreground="White" Click="BtnPay_Click"/>
+    </Grid>
+</Window>
